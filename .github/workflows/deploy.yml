@@ -1,4 +1,5 @@
 name: Deploy Smart Student Portal
+# Publishes the static portal whenever main is updated.
 
 on:
   push:
