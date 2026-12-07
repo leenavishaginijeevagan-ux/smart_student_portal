@@ -308,7 +308,7 @@ img {
       rgba(239, 246, 255, 0.91) 52%,
       rgba(244, 247, 252, 0.95) 100%
     ),
-    url('/assets/aistudio/image_c3eb77ef.png');
+    url('./assets/branding/act-campus.png');
   background-size: cover;
   background-position: center 22%;
   background-repeat: no-repeat;
@@ -577,7 +577,7 @@ img {
       rgba(11, 29, 58, 0.8) 55%,
       rgba(29, 78, 216, 0.68) 100%
     ),
-    url('/assets/aistudio/image_c3eb77ef.png');
+    url('./assets/branding/act-campus.png');
   background-size: cover;
   background-position: center 42%;
   color: #ffffff;
@@ -1586,7 +1586,7 @@ textarea.input-control {
       rgba(11, 29, 58, 0.8) 55%,
       rgba(29, 78, 216, 0.72) 100%
     ),
-    url('/assets/aistudio/image_c3eb77ef.png');
+    url('./assets/branding/act-campus.png');
   background-size: cover;
   background-position: center 42%;
   color: #ffffff;
