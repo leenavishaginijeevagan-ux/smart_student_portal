@@ -1,20 +1,18 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/leenavishaginijeevagan-ux/smart_student_portal.git" />
-</div>
+# Smart Student Portal
 
-# Run and deploy your AI Studio app
+A student registration and profile management portal for managing student details, academic records, skills, and profiles.
 
-This contains everything you need to run your app locally.
+## Live Website
 
-View your app :https://github.com/leenavishaginijeevagan-ux/smart_student_portal.git
+https://leenavishaginijeevagan-ux.github.io/smart_student_portal/
 
-## Run Locally
+## Features
 
-**Prerequisites:**  Node.js
+- Student registration and profile management
+- Student directory and search
+- Academic details and skills
+- Client-side data storage in the browser
 
+## Deployment
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+The website is published using GitHub Pages and automatically redeploys when changes are pushed to the main branch.
