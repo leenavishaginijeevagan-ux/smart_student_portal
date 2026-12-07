@@ -350,7 +350,7 @@ function renderDashboardView(container) {
         <div class="hero-copy">
           <div class="hero-brand-row">
             <span class="hero-crest">
-              <img src="/assets/aistudio/image_7c756413.png" alt="Agni College of Technology crest" />
+              <img src="./assets/branding/act-logo.png" alt="Agni College of Technology crest" />
             </span>
             <p class="hero-kicker">Agni College of Technology &middot; Smart Student Portal</p>
           </div>
